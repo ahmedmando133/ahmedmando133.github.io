@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ahmed Abdel-Mawgood | HealthTech Web Apps, AI Automation &amp; EN-AR Medical Translation</title>
+<style>
+  :root {
+    --bg: #0b1120;
+    --surface: #111827;
+    --card: #1e293b;
+    --border: #334155;
+    --accent: #14b8a6;
+    --accent-soft: rgba(20, 184, 166, 0.14);
+    --blue: #38bdf8;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
+  header {
+    background: radial-gradient(circle at top right, #0f3b4c 0%, #0b1120 65%);
+    border-bottom: 1px solid var(--border);
+    padding: 54px 0 42px;
+  }
+  .pill {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: #5eead4;
+    border: 1px solid rgba(94, 234, 212, 0.3);
+    border-radius: 999px;
+    padding: 4px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 14px;
+  }
+  h1 { font-size: 36px; font-weight: 800; line-height: 1.2; margin-bottom: 10px; }
+  .lead { font-size: 17px; color: #cbd5e1; max-width: 780px; margin-bottom: 22px; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+  }
+  .btn-primary { background: var(--accent); color: #042f2e; border-color: var(--accent); }
+  .btn:hover { opacity: 0.92; text-decoration: none; }
+  section { padding: 42px 0; border-bottom: 1px solid rgba(51, 65, 85, 0.5); }
+  h2 { font-size: 24px; margin-bottom: 8px; color: #ffffff; }
+  .sec-sub { color: var(--muted); margin-bottom: 24px; font-size: 15px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 18px;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .card h3 { font-size: 18px; color: #5eead4; margin-bottom: 8px; }
+  .card p { font-size: 14px; color: #cbd5e1; margin-bottom: 14px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+  .tag {
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: #bae6fd;
+    font-size: 11.5px;
+    padding: 3px 9px;
+    border-radius: 6px;
+  }
+  .links { display: flex; gap: 14px; font-size: 13.5px; font-weight: 600; }
+  .sample-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 16px;
+  }
+  .sample-card h3 { font-size: 17px; color: #5eead4; margin-bottom: 10px; }
+  .bilingual { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .en-txt { background: #0f172a; padding: 12px; border-radius: 8px; font-size: 13.5px; color: #e2e8f0; border-left: 3px solid var(--blue); }
+  .ar-txt { background: #0f172a; padding: 12px; border-radius: 8px; font-size: 14px; color: #e2e8f0; direction: rtl; text-align: right; border-right: 3px solid var(--accent); line-height: 1.75; }
+  @media (max-width: 760px) { .bilingual { grid-template-columns: 1fr; } h1 { font-size: 28px; } }
+  footer { padding: 28px 0; color: var(--muted); font-size: 13.5px; text-align: center; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="pill">Pharmacist (B.Pharm, Clinical Diploma, MBA) &bull; Web Apps &amp; AI Automation &bull; EN&ndash;AR Medical Translator</div>
+    <h1>Ahmed Abdel-Mawgood</h1>
+    <p class="lead">
+      Building clinical web applications, interactive health dashboards, and Python/LLM automation pipelines &mdash; alongside accurate English&ndash;Arabic medical and pharmaceutical translation backed by 6 years in the pharmaceutical industry.
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://mandoros.onrender.com" target="_blank">Live App: MANDOROS</a>
+      <a class="btn" href="https://github.com/ahmedmando133" target="_blank">GitHub (@ahmedmando133)</a>
+      <a class="btn" href="https://www.proz.com/translator/4837489" target="_blank">ProZ Translator Profile</a>
+      <a class="btn" href="https://www.linkedin.com/in/ahmed-abdelmawgood-" target="_blank">LinkedIn</a>
+      <a class="btn" href="mailto:ahmed.mohamed.abdelmawgoud@gmail.com">Email Me</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="projects">
+    <h2>HealthTech Web Apps, Dashboards &amp; AI Automation</h2>
+    <p class="sec-sub">Production web tools, clinical trial pipelines, interactive dashboards, and medical automation built and published on GitHub.</p>
+    <div class="grid">
+      <article class="card">
+        <div>
+          <h3>MANDOROS &mdash; Clinical Trial &amp; Meta-Analysis Web App</h3>
+          <p>Cloud web platform transforming raw clinical trial RCT PDFs into audit-verified evidence databases with deterministic JSON schema validation, Cochrane RoB 2.0, GRADE, PRISMA synthesis, and interactive Plotly dashboards.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Web App</span><span class="tag">Plotly</span><span class="tag">AI Pipeline</span><span class="tag">Render</span></div>
+        </div>
+        <div class="links">
+          <a href="https://mandoros.onrender.com" target="_blank">Live Production App &rarr;</a>
+          <a href="https://github.com/ahmedmando133/mandoros" target="_blank">GitHub Repo &rarr;</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <h3>MANDOROS-Blind &mdash; Automated Trial QA &amp; Excel Engine</h3>
+          <p>Deterministic clinical trial verification &amp; statistical QA pipeline checking CONSORT 2025, ICH E9, and Cochrane RoB 2 compliance, atomic comparison operators, and automated pytest regression fixtures.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">pytest</span><span class="tag">Excel Automation</span><span class="tag">Biostatistics</span></div>
+        </div>
+        <div class="links">
+          <a href="https://github.com/ahmedmando133/Mandoros-Blind" target="_blank">GitHub Repo &rarr;</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <h3>Alamal Air Watch &mdash; Bilingual Medical Weather Web App</h3>
+          <p>Responsive EN/AR clinical weather, allergy, asthma &amp; dust-storm bulletin web app covering 6 Libyan cities using live Open-Meteo &amp; CAMS Air Quality APIs, WHO thresholds, and a Sales/Inventory dashboard.</p>
+          <div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">Open-Meteo API</span><span class="tag">EN/AR RTL</span></div>
+        </div>
+        <div class="links">
+          <a href="https://github.com/ahmedmando133/Alamal-airwatch" target="_blank">GitHub Repo &rarr;</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <h3>Neurovascular &amp; Otological Case Study Dashboard</h3>
+          <p>Interactive web-based medical case study dashboard visualizing structured clinical findings and diagnostic insights for healthcare professionals.</p>
+          <div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">Data Visualization</span></div>
+        </div>
+        <div class="links">
+          <a href="https://github.com/ahmedmando133/Neurovascular-otological-case-study-dashboard" target="_blank">GitHub Repo &rarr;</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <h3>Medical Weather Bulletin Engine</h3>
+          <p>Automated Python pipeline fetching live environmental &amp; pollen indices, triggering Red Alert storm themes, and rendering high-resolution clinical infographics via HTML2Image &amp; Pillow with email dispatch.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">HTML2Image</span><span class="tag">Pillow</span><span class="tag">Automation</span></div>
+        </div>
+        <div class="links">
+          <a href="https://github.com/ahmedmando133/medical_weather_alamal" target="_blank">GitHub Repo &rarr;</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <h3>Mando Sales Intelligence Bot</h3>
+          <p>Python + Gemini LLM sales intelligence assistant featuring automated Excel/CSV territory data ingestion, chunking, query engine, and AI-assisted field planning.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Gemini API</span><span class="tag">Data Pipelines</span><span class="tag">AI Assistant</span></div>
+        </div>
+        <div class="links">
+          <a href="https://github.com/ahmedmando133/Mando_sales_bot" target="_blank">GitHub Repo &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="credentials">
+    <h2>Education &amp; Verified Training</h2>
+    <p class="sec-sub">Pharmacist combining clinical pharmacy, strategic management, and hands-on AI &amp; software engineering.</p>
+    <div class="grid">
+      <article class="card">
+        <div>
+          <h3>Academic Degrees</h3>
+          <p><strong>MBA (Strategic Management)</strong> &mdash; Arab Academy for Science, Technology &amp; Maritime Transport (2021&ndash;2023)<br>
+          <strong>Clinical Pharmacy Diploma</strong> &mdash; Tanta University (2020&ndash;2021, GPA 3.9)<br>
+          <strong>Bachelor of Pharmacy (B.Pharm)</strong> &mdash; Port Said University (2014&ndash;2019)</p>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <h3>Verified 2026 Training &amp; Certificates</h3>
+          <p><strong>AI Engineer Agentic Track: The Complete Agent &amp; MCP Course (21 hrs)</strong> &mdash; Udemy (Dec 2026)<br>
+          <strong>PMP Exam Prep (35 PDU/Contact Hours Certificate of Completion)</strong> &mdash; TIA Education Group (Dec 2026)</p>
+          <div class="links">
+            <a href="https://ude.my/UC-7e764972-4f27-4836-bce7-9f386b1d785d" target="_blank">Verify Udemy Certificate &rarr;</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="translation">
+    <h2>EN&ndash;AR Medical &amp; Pharmaceutical Translation</h2>
+    <p class="sec-sub">Services: Translation, Editing/Proofreading, Web &amp; App Localization (EN&harr;AR), Medical Content Writing | PILs, SmPCs, ICFs, Clinical Education.</p>
+    <div class="sample-card">
+      <h3>Sample 1: Patient &amp; HCP Clinical Education &mdash; Intranasal Corticosteroids for Allergic Rhinitis</h3>
+      <div class="bilingual">
+        <div class="en-txt">Intranasal corticosteroids (INCS) are the most effective first-line pharmacotherapy for patients with moderate-to-severe or persistent allergic rhinitis. By acting directly on the nasal mucosa, they inhibit local inflammatory mediators, effectively relieving nasal congestion, rhinorrhea, sneezing, and nasal itching.</div>
+        <div class="ar-txt">تُعَدُّ الكورتيكوستيرويدات الأنفية الموضعية (Intranasal Corticosteroids) الخيار الدوائي الأول الأكثر فعاليةً للمرضى المصابين بالتهاب الأنف التحسسي المتوسط إلى الشديد أو المستمر. وتعمل هذه الأدوية مباشرةً على الغشاء المخاطي للأنف لتثبيط الوسائط الالتهابية الموضعية، مما يخفف بفعالية من احتقان الأنف وسيلانه والعطاس والحكة الأنفية.</div>
+      </div>
+    </div>
+    <div class="sample-card">
+      <h3>Sample 2: Clinical Trials &mdash; Informed Consent Form (ICF) Excerpt</h3>
+      <div class="bilingual">
+        <div class="en-txt">Your participation in this clinical trial is completely voluntary; you may decline or withdraw at any time without giving a reason and without penalty or loss of standard medical care. All personal and medical records collected during this trial will remain strictly confidential and coded.</div>
+        <div class="ar-txt">مشاركتك في هذه التجربة السريرية طوعية تمامًا؛ إذ يحق لك رفض المشاركة أو الانسحاب من الدراسة في أي وقت دون إبداء أي سبب، ودون التعرض لأي عقوبة أو فقدان للرعاية الطبية المعتادة التي تستحقها. ستُحفَظ جميع السجلات الشخصية والطبية التي تُجمَع خلال هذه التجربة بسرية تامة، وسيجري ترميزها لحماية هويتك.</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Ahmed Abdel-Mawgood &bull; Tripoli, Libya &bull; ahmed.mohamed.abdelmawgoud@gmail.com &bull; +218 931571358
+  </div>
+</footer>
+</body>
+</html>
